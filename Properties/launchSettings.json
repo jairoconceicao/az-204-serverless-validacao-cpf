@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "az_204_serverless_validacao_cpf": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7050",
+      "launchBrowser": false
+    }
+  }
+}
